@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1.0",
+  "creature.vanguard": {
+    "sounds": {
+      "idle": {
+        "sound": "mob.vindicator.idle",
+        "volume": 1.0
+      },
+      "hurt": {
+        "sound": "mob.vindicator.hurt",
+        "volume": 1.0
+      },
+      "death": {
+        "sound": "mob.vindicator.death",
+        "volume": 1.0
+      }
+    }
+  }
+}

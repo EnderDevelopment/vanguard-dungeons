@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.enderdev.vanguard.general": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": ["idle", "look_at_target"],
+          "transitions": [
+            { "moving": "query.modified_move_speed > 0.1" },
+            { "attacking": "variable.attack_time > 0" }
+          ]
+        },
+        "moving": {
+          "animations": ["walk", "look_at_target"],
+          "transitions": [
+            { "default": "query.modified_move_speed <= 0.1" },
+            { "attacking": "variable.attack_time > 0" }
+          ]
+        },
+        "attacking": {
+          "animations": ["attack", "look_at_target"],
+          "blend_transition": 0.2,
+          "transitions": [
+            { "default": "variable.attack_time <= 0 && query.modified_move_speed <= 0.1" },
+            { "moving": "variable.attack_time <= 0 && query.modified_move_speed > 0.1" }
+          ]
+        }
+      }
+    }
+  }
+}

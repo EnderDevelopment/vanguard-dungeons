@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "enderdev:vanguard",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vanguard"
+      },
+      "geometry": {
+        "default": "geometry.enderdev.vanguard"
+      },
+      "animations": {
+        "walk": "animation.enderdev.vanguard.walk",
+        "idle": "animation.enderdev.vanguard.idle",
+        "attack": "animation.enderdev.vanguard.attack",
+        "look_at_target": "animation.enderdev.vanguard.look_at_target"
+      },
+      "animation_controllers": [
+        {
+          "general": "controller.animation.enderdev.vanguard.general"
+        }
+      ],
+      "render_controllers": ["controller.render.enderdev.vanguard"],
+      "spawn_egg": {
+        "base_color": "#3a4a5c",
+        "overlay_color": "#c9873a"
+      }
+    }
+  }
+}
